@@ -1,0 +1,45 @@
+xzsdfbuurjiosaedfawerfqfffffqaqdfsaafjnafkjdujafv dhjfkakjkfkljjdkjfkkjfjfddjkaklkdkfkdfkkajdksjdifaskdifjkj
+
+
+
+
+
+
+
+
+
+; === AutoHotkey v2 Shortcuts ===
+
+!x::WinClose("A")                          ; Alt + X closes active window
+!a::Run("wt.exe")                          ; Alt + A opens Windows Terminal
+!d::Run("code")                            ; Alt + D opens Visual Studio Code (requires 'code' in PATH)
+!c::Send("^Tab")                           ; Alt + C switches to next tab
+!n::Run("notepad.exe")                     ; Alt + N opens Notepad
+!b::Run("https://www.google.com")          ; Alt + B opens default browser to Google
+!s::Run("ms-copilot://")                   ; Alt + S opens Microsoft Copilot (Windows 11 shortcut URI)
+!m::Run("explorer.exe")                    ; Alt + M opens File Explorer
+
+; === End of Script ===
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
